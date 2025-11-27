@@ -1,0 +1,214 @@
+.form-container{
+    background-color: #fff;
+    margin-bottom: 50px;
+  }
+  .page-header{
+  padding: 30px;
+  margin-bottom: 3px;
+  border-radius: 5px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+  }
+  .form-note{
+    text-align: right;
+    margin-bottom:10px;
+  }
+  button.mdc-fab.mdc-fab--mini.mat-mdc-mini-fab {
+  border: 2px solid #243c7c;
+  }
+ 
+  .user-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap:20px;
+  }
+  .input-box p{
+      margin-bottom: -21px;
+      margin-top: 8px;
+  }
+  
+  .input-box {
+  margin-bottom: -3px;
+  width: 32%;
+  }
+  
+  .input-box.full-width {
+  width: 100%;
+  }
+  
+  .input-box label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: #333;
+  }
+  
+  .input-box input,
+  .input-box select
+{
+  width: 100%;
+  height: 35px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  margin-bottom: -10px;
+  }
+  .input-box textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    font-size: 13px;
+    transition: all 0.3s ease;
+    }
+  .input-box input:focus,
+  .input-box select:focus,
+  .input-box textarea:focus {
+  border-color: #243c7c;
+  box-shadow: 0 0 5px rgba(63, 85, 206, 0.5);
+  }
+  
+  .input-box .error {
+  color: red;
+  font-size: 12px;
+  }
+ 
+  .button-row {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+  }
+  
+  .booking-button-row {
+  display: flex;
+  justify-content: center;
+   flex-direction: row;
+  margin-top: 15px;
+  gap: 10px;
+  }
+  .simple-button {
+  padding: 7px 15px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: capitalize;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin: 0 10px;
+  }
+  
+  .primary-button {
+  background-color: #007bff;
+  color: white;
+  }
+  .required {
+    color: red;
+    font-size: 13px;
+  }
+  .secondary-button {
+  background-color: #dc4226;
+  color: white;
+  }
+  
+  .simple-button:hover {
+  opacity: 0.9;
+  }
+  
+  .simple-button:disabled {
+  cursor: not-allowed;
+  background-color: #ccc;
+  color: #666;
+  border-color: #ccc;
+  }
+ 
+ 
+  .input-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 35px;
+    width: 40px;
+    background-color: #f0f0f0;
+    border-right: 1px solid #ccc;
+    color: #333;
+    font-size: 20px;
+  }
+  
+  
+  @media (max-width: 1366px) {
+    .user-details {
+     gap: 15px;
+    }
+  }
+ 
+  @media (max-width: 1026px) {
+    .user-details {
+      gap: 10px;
+     }
+  }
+  @media (max-width: 1024px) {
+  .container {
+   padding: 20px;
+  }
+  .user-details {
+    gap: 15px;
+  }
+ 
+  .input-box {
+   width: 48%;
+  }
+  }
+  
+  @media (max-width: 768px) {
+    .user-details {
+      flex-direction: column;
+      gap: 10px;
+    }
+  
+  .input-box {
+   width: 100%;
+  }
+  
+  .button-row {
+   flex-direction: column;
+  }
+  
+  .simple-button {
+   width: 100%;
+   margin: 10px 0;
+  }
+  
+  .input-icon{
+    height: 35px;
+  }
+ 
+ 
+  }
+  
+  @media (max-width: 480px) {
+  
+  h2 {
+   font-size: 18px;
+  }
+  
+  .input-box input,
+  .input-box select,
+  .input-box textarea {
+   height: 35px;
+   font-size: 12px;
+  }
+  .input-icon{
+    height: 35px;
+  }
+  
+  .simple-button {
+   font-size: 14px;
+  }
+  }
+ 
+ 
+ 
+ 
